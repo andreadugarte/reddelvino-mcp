@@ -29,6 +29,7 @@ const transports = {
       args: [fileURLToPath(new URL("../dist/stdio.js", import.meta.url))],
       stderr: "ignore",
     }),
+  "public http": () => new StreamableHTTPClientTransport(new URL("/public/mcp", url)),
   http: () =>
     new StreamableHTTPClientTransport(url, {
       requestInit: { headers: { Authorization: `Bearer ${apiKey}` } },
