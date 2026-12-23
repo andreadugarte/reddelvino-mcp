@@ -25,6 +25,14 @@ npm run build
 npm test
 ```
 
+### Try the live server
+
+`https://reddelvino-mcp.vercel.app/public/mcp` is open and read-only. Add it to ChatGPT (Plugins > Add custom MCP server, no authentication) or to Claude Code:
+
+```bash
+claude mcp add --transport http reddelvino-live https://reddelvino-mcp.vercel.app/public/mcp
+```
+
 ### Claude Code
 
 Run this from the project folder:
@@ -59,6 +67,8 @@ Clients call `http://127.0.0.1:3000/mcp` with the header `Authorization: Bearer 
 ```bash
 claude mcp add --transport http reddelvino-remote https://YOUR-PROJECT.vercel.app/mcp --header "Authorization: Bearer YOUR-KEY"
 ```
+
+The same server also answers at `/public/mcp` without a key, because the catalogue is public and every tool is read-only.
 
 On other hosts, also set `HOST=0.0.0.0`.
 
