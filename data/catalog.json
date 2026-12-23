@@ -1,0 +1,31 @@
+{
+  "source": "https://www.reddelvino.com/es/wines",
+  "snapshotDate": "2026-12-23",
+  "currency": "CLP",
+  "wines": [
+    { "slug": "campesino-chardonnay-gran-reserva", "name": "Campesino Chardonnay Gran Reserva", "brand": "Campesino", "grape": "Chardonnay", "style": "white", "vintage": 2021, "price": 10000, "inStock": true },
+    { "slug": "campesino-carmenere", "name": "Campesino Carménère", "brand": "Campesino", "grape": "Carménère", "style": "red", "vintage": 2021, "price": 9000, "inStock": true },
+    { "slug": "campesino-chardonnay", "name": "Campesino Chardonnay", "brand": "Campesino", "grape": "Chardonnay", "style": "white", "vintage": 2022, "price": 6500, "inStock": true },
+    { "slug": "don-clemente-cabernet-sauvignon", "name": "Don Clemente Cabernet Sauvignon", "brand": "Don Clemente", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 18750, "inStock": true },
+    { "slug": "don-clemente-carmenere", "name": "Don Clemente Carménère", "brand": "Don Clemente", "grape": "Carménère", "style": "red", "vintage": null, "price": 15000, "inStock": true },
+    { "slug": "don-clemente-chardonnay-late-harvest", "name": "Don Clemente Chardonnay Late Harvest", "brand": "Don Clemente", "grape": "Chardonnay", "style": "sweet", "vintage": null, "price": 10000, "inStock": true },
+    { "slug": "don-clemente-merlot", "name": "Don Clemente Merlot", "brand": "Don Clemente", "grape": "Merlot", "style": "red", "vintage": null, "price": 15000, "inStock": true },
+    { "slug": "don-clemente-rose", "name": "Don Clemente Rosé", "brand": "Don Clemente", "grape": "Rosé", "style": "rose", "vintage": null, "price": 10000, "inStock": true },
+    { "slug": "don-dago-merlot", "name": "Don Dago Merlot", "brand": "Don Dago", "grape": "Merlot", "style": "red", "vintage": null, "price": 10000, "inStock": true },
+    { "slug": "un-buen-caballero-cabernet-sauvignon", "name": "Un Buen Caballero Cabernet Sauvignon", "brand": "Un Buen Caballero", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 7750, "inStock": true },
+    { "slug": "la-pascuala-cabernet-sauvignon", "name": "La Pascuala Cabernet Sauvignon", "brand": "La Pascuala", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 13750, "inStock": true },
+    { "slug": "la-pascuala-carmenere", "name": "La Pascuala Carménère", "brand": "La Pascuala", "grape": "Carménère", "style": "red", "vintage": null, "price": 13750, "inStock": true },
+    { "slug": "la-pascuala-malbec", "name": "La Pascuala Malbec", "brand": "La Pascuala", "grape": "Malbec", "style": "red", "vintage": null, "price": 13750, "inStock": true },
+    { "slug": "la-pascuala-tinaja", "name": "La Pascuala Tinaja", "brand": "La Pascuala", "grape": "Ensamblaje", "style": "red", "vintage": null, "price": 31500, "inStock": true },
+    { "slug": "cea-mito-carmenere", "name": "Mito Carménère", "brand": "Cea", "grape": "Carménère", "style": "red", "vintage": null, "price": 10000, "inStock": true },
+    { "slug": "cea-relato-cabernet-sauvignon", "name": "Relato Cabernet Sauvignon", "brand": "Cea", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 10000, "inStock": true },
+    { "slug": "parcela-33-cabernet-sauvignon-reserva", "name": "Parcela 33 Cabernet Sauvignon Reserva", "brand": "Parcela 33", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 18750, "inStock": true },
+    { "slug": "guairabo-cabernet-sauvignon", "name": "Guairabo Cabernet Sauvignon", "brand": "Guairabo", "grape": "Cabernet Sauvignon", "style": "red", "vintage": null, "price": 8000, "inStock": false },
+    { "slug": "guairabo-carignan", "name": "Guairabo Carignan", "brand": "Guairabo", "grape": "Carignan", "style": "red", "vintage": null, "price": 8000, "inStock": false },
+    { "slug": "guairabo-petit-verdot", "name": "Guairabo Petit Verdot", "brand": "Guairabo", "grape": "Petit Verdot", "style": "red", "vintage": null, "price": 8000, "inStock": false },
+    { "slug": "guairabo-rose-late-harvest", "name": "Guairabo Rosé Late Harvest", "brand": "Guairabo", "grape": "Rosé", "style": "sweet", "vintage": null, "price": 6000, "inStock": false },
+    { "slug": "guairabo-semillon-late-harvest", "name": "Guairabo Semillón Late Harvest", "brand": "Guairabo", "grape": "Semillón", "style": "sweet", "vintage": null, "price": 6000, "inStock": false },
+    { "slug": "el-huape-loco-gera", "name": "Loco Gera", "brand": "El Huape", "grape": "Ensamblaje", "style": "red", "vintage": null, "price": 6000, "inStock": false },
+    { "slug": "parcela-33-ensamblaje", "name": "Parcela 33 Ensamblaje", "brand": "Parcela 33", "grape": "Ensamblaje", "style": "red", "vintage": null, "price": 18750, "inStock": false }
+  ]
+}
